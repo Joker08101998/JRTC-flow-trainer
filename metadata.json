@@ -1,0 +1,6 @@
+{
+  "name": "JRTC Flow-Trainer",
+  "description": "Dunkler Cyberpunk Rap-Flow-Trainer mit Betonungs-Analyse, automatischem Silbenzähler, Web-Audio-Drum-Loop und Live-Teleprompter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
